@@ -1,0 +1,14 @@
+[package]
+name = "flint"
+version = "0.1.0"
+edition = "2021"
+
+# No dependencies: only the Rust standard library is allowed.
+
+[[bin]]
+name = "flint"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
